@@ -1,5 +1,9 @@
 # To-Do List API
 
+## API documentation (Swagger)
+
+![Swagger UI showing the to-do API endpoints](swagger.png)
+
 A small REST API built with [FastAPI](https://fastapi.tiangolo.com/) that manages a to-do list. It supports full CRUD: create, read, update and delete tasks. Tasks are kept in memory, so the list resets to its three starting tasks whenever the server restarts.
 
 ## Install and run
